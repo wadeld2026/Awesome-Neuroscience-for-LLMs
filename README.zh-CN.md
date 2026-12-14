@@ -101,7 +101,9 @@ Nature Communications · 2026 · [论文](https://www.nature.com/articles/s41467
 
 **反复执行后，AI 能否绕过逐步推理直接行动？** [Code as Policies（代码即策略）](https://arxiv.org/abs/2209.07753)将反复试错与推理得到的经验固化为可执行程序，由感知与环境反馈直接驱动动作，使 AI 在执行时无需重新规划，形成类似本能的底层行动能力。
 
-[Pixel Code Policy](https://arxiv.org/abs/2611.40331)（2026 · [代码](https://github.com/Jianghanxiao/PixelCodePolicy)）从 1、10、50 次人类示范中生成视觉运动程序。在相同的 20 个摆位上，插细销分别成功 **0、10、19 次**（0%、50%、95%），部署执行时无需神经网络推理。这是[单项任务的结果](https://jianghanxiao.github.io/pixel-code-policy/assets/files/pixel_code_policy.pdf#page=6)。
+- **电脑操作 · [SkillWeaver](https://arxiv.org/pdf/2504.07079#page=7)（2025）**：让智能体在每个网站做 160 轮探索与测试，将成功交互写成带参数和前提的 Python 函数。同一 GPT-4o 在 WebArena 上成功率从 **22.6%** 升至 **29.8%**，四个真实站点平均从 **40.2%** 升至 **56.2%**；但其中汽车站点停留在 11.1%，原站点练习不能保证跨站迁移（表 1、2）。
+- **机器人操作 · [Pixel Code Policy](https://arxiv.org/abs/2611.40331)（2026 · [代码](https://github.com/Jianghanxiao/PixelCodePolicy)）**：从人类示范中生成视觉运动程序。真机插细销在同一组 20 个测试摆位上，1、10、50 次示范生成的程序分别成功 **0、10、19 次**（0%、50%、95%），部署时无需神经网络推理。这是单项任务消融，且前期生成成本较高（13 项 ALOHA 任务平均耗时 3.8 小时、1.12 亿 token，见[第 5–7 页](https://jianghanxiao.github.io/pixel-code-policy/assets/files/pixel_code_policy.pdf#page=6)）。
+- **自主练习 · [Playful Agentic Robot Learning](https://arxiv.org/pdf/2606.19419#page=8)（2026）**：在仿真中让机器人自主选择练习任务并积累技能库。固定测试时的 CaP-Agent0，在 LIBERO-PRO 上无预练为 **23.2%**，随机练 50 轮为 **24.7%**，优先挑少见且有希望学会的组合练 50 轮升至 **32.3%**。结果来自仿真，同等轮数的收益高度依赖任务选择策略（表 4）。
 
 ## 用模型研究人类记忆
 
