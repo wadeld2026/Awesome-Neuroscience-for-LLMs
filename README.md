@@ -16,7 +16,7 @@ How do ideas from neuroscience change what a language model remembers, learns or
 | Continual learning | Which updates interfere with old tasks? | [DeltaHippo](#deltahippo) |
 | Associative retrieval | How do partial cues recover distributed evidence? | [HippoRAG](#hipporag) · [HippoRAG 2](#hipporag-2) · [Nomi-Mem](#nomi-mem) |
 | Embodied memory | How can spatial context guide a decision? | [BSC-Nav](#bsc-nav) |
-| Skill automaticity | Can practice spare an agent from planning each move? | [Learned automaticity](#learned-automaticity) |
+| Instinct | Can repeated execution bypass step-by-step reasoning? | [Instinct](#instinct) |
 | Memory reconstruction | Which details get lost when we retell an event? | [Compressive RAG](#compressive-rag) |
 
 **How to read the evidence.** The first five entries change model computation or training. The next five modify the system around a model. The final study uses a model to investigate memory. [Recent neuroscience](#recent-neuroscience) has its own section. All numbers are author-reported. Each comparison applies to its own evaluation setup.
@@ -97,11 +97,11 @@ Nature Communications · 2026 · [Paper](https://www.nature.com/articles/s41467-
 
 In the real-robot text-instance navigation ablation, success rose from **52%** with landmarks alone to **78%** with the full system. Removing the map also removes dense visual features. This measures the contribution of the combined module (Supplementary Fig. 5c).
 
-### Learned automaticity
+### Instinct
 
-**Can practice spare an agent from planning each move?** With practice, a skill can [become automatic](https://pmc.ncbi.nlm.nih.gov/articles/PMC6443249/). [Code as Policies](https://arxiv.org/abs/2209.07753) offers an engineering analogy: a program adjusts actions to sensory feedback without asking the model to plan each step.
+**Can repeated execution bypass step-by-step reasoning?** Rather than invoking high-level planning on every step, [Code as Policies](https://arxiv.org/abs/2209.07753) compiles recurring skills into executable programs that react directly to sensory feedback—an engineering path toward instinct-like behavior.
 
-[Pixel Code Policy](https://arxiv.org/abs/2611.40331) (2026 · [Code](https://github.com/Jianghanxiao/PixelCodePolicy)) generated programs from 1, 10 or 50 demonstrations. Across the same 20 initial placements, they inserted a small pin successfully **0, 10 and 19 times**, respectively, without neural inference at run time. This comparison covers [one task](https://jianghanxiao.github.io/pixel-code-policy/assets/files/pixel_code_policy.pdf#page=6).
+[Pixel Code Policy](https://arxiv.org/abs/2611.40331) (2026 · [Code](https://github.com/Jianghanxiao/PixelCodePolicy)) generated visual-motor programs from 1, 10 or 50 human demonstrations. Across the same 20 initial placements, they inserted a small pin successfully **0, 10 and 19 times** (0%, 50%, 95%), respectively, without neural inference at run time. This comparison covers [one task](https://jianghanxiao.github.io/pixel-code-policy/assets/files/pixel_code_policy.pdf#page=6).
 
 ## Modeling human memory
 
