@@ -16,9 +16,10 @@
 | 持续学习 | 哪些更新会干扰旧任务？ | [DeltaHippo](#deltahippo) |
 | 联想检索 | 如何由局部线索找回分散的证据？ | [HippoRAG](#hipporag) · [HippoRAG 2](#hipporag-2) · [Nomi-Mem](#nomi-mem) |
 | 具身记忆 | 空间情境如何影响行动？ | [BSC-Nav](#bsc-nav) |
+| 技能自动化 | 练熟后，AI 能否不再逐步推理？ | [习得性本能](#习得性本能) |
 | 记忆重建 | 复述一段经历会丢失哪些细节？ | [Compressive RAG](#compressive-rag) |
 
-**如何理解证据。** 前五项工作改变模型计算或训练方式，接下来四项改变外围系统，最后一项用模型研究记忆。[近期脑科学发现](#近期脑科学发现)单独列出。所有数字均来自论文作者报告，尚未独立复现，比较限于各自的实验设置。
+**如何理解证据。** 前五项工作改变模型计算或训练方式，接下来五项改变外围系统，最后一项用模型研究记忆。[近期脑科学发现](#近期脑科学发现)单独列出。所有数字均来自论文作者报告，尚未独立复现，比较限于各自的实验设置。
 
 ## 模型架构与训练
 
@@ -96,6 +97,12 @@ Nature Communications · 2026 · [论文](https://www.nature.com/articles/s41467
 
 在真机文本指定目标导航消融中，只有地标记忆的成功率为 **52%**，完整系统为 **78%**。移除地图也会移除稠密视觉特征，差异反映了组合模块的贡献（补充图 5c）。
 
+### 习得性本能
+
+**练熟后，AI 能否不再逐步推理？** 这里的“本能”比喻练习形成的[技能自动化](https://pmc.ncbi.nlm.nih.gov/articles/PMC6443249/)。[代码即策略](https://arxiv.org/abs/2209.07753)把操作规则写成程序，让它根据感知反馈调整动作。
+
+[Pixel Code Policy](https://arxiv.org/abs/2611.40331)（2026 · [代码](https://github.com/Jianghanxiao/PixelCodePolicy)）分别用 1、10、50 次示范生成程序。在相同的 20 个摆位上，插细销分别成功 **0、10、19 次**，执行时无需神经网络推理。这是[单项任务的结果](https://jianghanxiao.github.io/pixel-code-policy/assets/files/pixel_code_policy.pdf#page=6)。
+
 ## 用模型研究人类记忆
 
 ### Compressive RAG
@@ -120,4 +127,4 @@ Nature Communications · 2026 · [论文](https://www.nature.com/articles/s41467
 
 欢迎[推荐论文或修正实验结果](CONTRIBUTING.md)。如果某个对照实验会改变我们对结果的理解，请指出它在论文中的位置。
 
-最近核对日期 2026-12-13 · [内容许可](LICENSE.md)
+最近核对日期 2026-12-14 · [内容许可](LICENSE.md)
